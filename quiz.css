@@ -1,0 +1,20 @@
+body {
+    background: #eef;
+    font-family: Arial;
+    text-align: center;
+}
+
+.quiz {
+    width: 350px;
+    background: white;
+    padding: 20px;
+    margin: 50px auto;
+    border-radius: 10px;
+}
+
+#answers button {
+    display: block;
+    width: 100%;
+    margin: 10px 0;
+    padding: 10px;
+}
